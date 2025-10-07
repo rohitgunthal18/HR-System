@@ -1,0 +1,182 @@
+═══════════════════════════════════════════════════════════════
+  COMPLETE LIST OF FILES TO UPLOAD TO GITHUB
+═══════════════════════════════════════════════════════════════
+
+✅ = MUST UPLOAD
+❌ = DO NOT UPLOAD
+
+═══════════════════════════════════════════════════════════════
+ROOT FOLDER
+═══════════════════════════════════════════════════════════════
+✅ .gitignore
+✅ README.md
+✅ DEPLOYMENT_GUIDE.md
+✅ QUICK_DEPLOY.md
+✅ DEPLOYMENT_SCREENSHOTS.md
+✅ MANUAL_UPLOAD_GUIDE.md
+✅ START_HERE.md
+✅ FIX_PORT_ISSUE.md
+✅ WINDOWS_START.bat
+✅ 🚀_START_DEPLOYMENT.md
+
+═══════════════════════════════════════════════════════════════
+BACKEND FOLDER
+═══════════════════════════════════════════════════════════════
+
+Backend/
+  ├── Controllers/
+  │   ✅ AnalyticsController.cs
+  │   ✅ AttendanceController.cs
+  │   ✅ AuthController.cs
+  │   ✅ DepartmentsController.cs
+  │   ✅ EmployeesController.cs
+  │   ✅ ReportsController.cs
+  │   ✅ SalaryController.cs
+  │
+  ├── Data/
+  │   ✅ ApplicationDbContext.cs
+  │
+  ├── Models/
+  │   ✅ Attendance.cs
+  │   ✅ Department.cs
+  │   ✅ Employee.cs
+  │   ✅ Salary.cs
+  │   ✅ User.cs
+  │
+  ├── Properties/
+  │   ✅ launchSettings.json
+  │
+  ├── Services/
+  │   ✅ AuthService.cs
+  │   ✅ IAuthService.cs
+  │   ✅ IReportService.cs
+  │   ✅ ReportService.cs
+  │
+  ✅ .gitignore
+  ✅ appsettings.json
+  ✅ appsettings.Development.json (if exists)
+  ✅ appsettings.Production.json
+  ✅ HRSystemAPI.csproj
+  ✅ Program.cs
+  │
+  ❌ bin/ (folder - DO NOT UPLOAD)
+  ❌ obj/ (folder - DO NOT UPLOAD)
+  ❌ publish/ (folder - DO NOT UPLOAD)
+  ❌ *.db (any database files - DO NOT UPLOAD)
+  ❌ *.db-shm (database files - DO NOT UPLOAD)
+  ❌ *.db-wal (database files - DO NOT UPLOAD)
+
+═══════════════════════════════════════════════════════════════
+FRONTEND FOLDER
+═══════════════════════════════════════════════════════════════
+
+frontend/
+  ├── public/
+  │   ✅ vite.svg (or any image files)
+  │
+  ├── src/
+  │   ├── components/
+  │   │   ✅ Layout.tsx
+  │   │   ✅ ProtectedRoute.tsx
+  │   │
+  │   ├── context/
+  │   │   ✅ AuthContext.tsx
+  │   │
+  │   ├── pages/
+  │   │   ✅ Analytics.tsx
+  │   │   ✅ Attendance.tsx
+  │   │   ✅ Dashboard.tsx
+  │   │   ✅ Departments.tsx
+  │   │   ✅ Employees.tsx
+  │   │   ✅ Home.tsx
+  │   │   ✅ Login.tsx
+  │   │   ✅ Reports.tsx
+  │   │   ✅ Salary.tsx
+  │   │
+  │   ├── services/
+  │   │   ✅ api.ts
+  │   │
+  │   ├── types/
+  │   │   ✅ index.ts
+  │   │
+  │   ✅ App.css (if exists)
+  │   ✅ App.tsx
+  │   ✅ index.css
+  │   ✅ main.tsx
+  │   ✅ vite-env.d.ts
+  │
+  ✅ .env.example
+  ✅ .gitignore
+  ✅ eslint.config.js
+  ✅ index.html
+  ✅ package.json
+  ✅ package-lock.json
+  ✅ postcss.config.js
+  ✅ tailwind.config.js
+  ✅ tsconfig.json
+  ✅ tsconfig.app.json
+  ✅ tsconfig.node.json
+  ✅ vercel.json
+  ✅ vite.config.ts
+  │
+  ❌ node_modules/ (folder - DO NOT UPLOAD)
+  ❌ dist/ (folder - DO NOT UPLOAD)
+  ❌ .env.local (file - DO NOT UPLOAD)
+  ❌ .env.production.local (file - DO NOT UPLOAD)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+TOTAL FILES TO UPLOAD: Approximately 70-80 files
+
+FOLDERS TO SKIP:
+  ❌ Backend/bin/
+  ❌ Backend/obj/
+  ❌ Backend/publish/
+  ❌ frontend/node_modules/
+  ❌ frontend/dist/
+  ❌ .vs/
+  ❌ .vscode/ (optional - you can upload if you want)
+
+CRITICAL FILES (Must Upload):
+  ✅ Backend/HRSystemAPI.csproj
+  ✅ Backend/Program.cs
+  ✅ Backend/appsettings.json
+  ✅ frontend/package.json
+  ✅ frontend/index.html
+  ✅ frontend/vercel.json
+  ✅ All .cs files in Backend/
+  ✅ All .tsx and .ts files in frontend/src/
+
+═══════════════════════════════════════════════════════════════
+QUICK CHECK
+═══════════════════════════════════════════════════════════════
+
+Before uploading, verify:
+  □ Deleted Backend/bin/ folder
+  □ Deleted Backend/obj/ folder
+  □ Deleted Backend/*.db files
+  □ Deleted frontend/node_modules/ folder
+  □ Deleted frontend/dist/ folder
+  □ Kept all .cs files
+  □ Kept all .tsx/.ts files
+  □ Kept package.json
+  □ Kept .csproj file
+  □ Kept .gitignore files
+
+═══════════════════════════════════════════════════════════════
+FILE SIZE CHECK
+═══════════════════════════════════════════════════════════════
+
+Your upload should be:
+  ✅ < 5 MB total (if excluding node_modules, bin, obj)
+  ❌ > 500 MB (you probably included node_modules!)
+
+If your folder is > 10 MB, check for:
+  - node_modules folder (should be excluded)
+  - bin/obj folders (should be excluded)
+  - Database files (should be excluded)
+
+═══════════════════════════════════════════════════════════════
+
